@@ -4,7 +4,7 @@ import SummaryAndReports from "./SummaryAndReports/SummaryAndReports";
 
 export default function MainContent() {
   const [orders, setOrders] = useState([]);
-  console.log(orders);
+  console.log(orders, setOrders);
 
   // function handel(value) {
   //   setOrders(value);
