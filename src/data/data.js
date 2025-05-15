@@ -7,24 +7,64 @@ import hamburger from "../assets/hamburger.svg";
 import pizza from "../assets/pizza.svg";
 import sandwich from "../assets/sandwich-svgrepo-com (1).svg";
 import submarineSandwich from "../assets/submarine.svg";
-import Flas from "../Components/ComponentSvg/Flas";
-import Minus from "../Components/ComponentSvg/Minus";
 /* items data start */
 const itemsData = [
-  { svg: hamburger, name: "Hamburger", price: 300, Flas, Minus },
-  { svg: chicken, name: "Chicken Nuggets", price: 200, Flas, Minus },
+  {
+    svg: hamburger,
+    name: "Hamburger",
+    price: 300,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
+  {
+    svg: chicken,
+    name: "Chicken Nuggets",
+    price: 200,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
   {
     svg: submarineSandwich,
     name: "Submarine Sandwich",
     price: 400,
-    Flas,
-    Minus,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
   },
-  { svg: pizza, name: "Pizza slices", price: 500, Flas, Minus },
-  { svg: coffee, name: "Coffee", price: 150, Flas, Minus },
-  { svg: fish, name: "Fish", price: 500, Flas, Minus },
-  { svg: grill, name: "grill", price: 120, Flas, Minus },
-  { svg: sandwich, name: "Sandwich", price: 500, Flas, Minus },
+  {
+    svg: pizza,
+    name: "Pizza slices",
+    price: 500,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
+  {
+    svg: coffee,
+    name: "Coffee",
+    price: 150,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
+  {
+    svg: fish,
+    name: "Fish",
+    price: 500,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
+  {
+    svg: grill,
+    name: "grill",
+    price: 120,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
+  {
+    svg: sandwich,
+    name: "Sandwich",
+    price: 500,
+    position: true,
+    id: Math.floor(1000 + Math.random() * 9000),
+  },
 ];
 /* items data end */
 /* th data start */
