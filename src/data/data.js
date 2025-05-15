@@ -14,7 +14,7 @@ const itemsData = [
     name: "Hamburger",
     price: 300,
     position: true,
-    id: Math.floor(1000 + Math.random() * 9000),
+    id: Math.floor(10 + Math.random() * 90),
   },
   {
     svg: chicken,

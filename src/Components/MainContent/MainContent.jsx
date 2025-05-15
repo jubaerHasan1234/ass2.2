@@ -7,11 +7,11 @@ import SummaryAndReports from "./SummaryAndReports/SummaryAndReports";
 export default function MainContent() {
   /* initial value start */
   const initialCustomer = {
-    id: Math.floor(1000 + Math.random() * 9000),
+    id: Math.floor(10 + Math.random() * 90),
     name: "",
     items: 0,
     amount: 0,
-    status: "pending",
+    status: "PENDING",
   };
   /* initial value end */
   const [customerOrders, setCustomerOrders] = useState([]);
@@ -19,20 +19,21 @@ export default function MainContent() {
   const [itemsData, setItemsData] = useState([...items]);
   /* handel function start */
   function handelSubmit(customer) {
-    setCustomerOrders([...customerOrders, customer]);
-    setCustomer({ ...initialCustomer });
-    setItemsData((prev) =>
-      prev.map((item) => {
-        if (item.position) {
-          return item;
-        } else {
-          return { ...item, position: true };
-        }
-      })
-    );
+    if (customer.name && customer.items) {
+      setCustomerOrders([...customerOrders, customer]);
+      setCustomer({ ...initialCustomer });
+      setItemsData((prev) =>
+        prev.map((item) => {
+          if (item.position) {
+            return item;
+          } else {
+            return { ...item, position: true };
+          }
+        })
+      );
+    }
   }
   /* handel function end */
-  console.log(customerOrders);
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 flex-grow">
@@ -43,7 +44,10 @@ export default function MainContent() {
         itemsData={itemsData}
         setItemsData={setItemsData}
       />
-      <SummaryAndReports />
+      <SummaryAndReports
+        customerOrders={customerOrders}
+        setCustomerOrders={setCustomerOrders}
+      />
     </div>
   );
 }
