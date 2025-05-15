@@ -7,7 +7,7 @@ import SummaryAndReports from "./SummaryAndReports/SummaryAndReports";
 export default function MainContent() {
   /* initial value start */
   const initialCustomer = {
-    id: Math.floor(10 + Math.random() * 90),
+    id: Math.floor(Math.random() * 9000) + 1000,
     name: "",
     items: 0,
     amount: 0,
