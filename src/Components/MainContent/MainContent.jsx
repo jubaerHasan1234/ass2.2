@@ -1,9 +1,14 @@
+import { useState } from "react";
+
 import Create from "./Create";
 import SummaryAndReports from "./SummaryAndReports/SummaryAndReports";
 
 export default function MainContent() {
   // const [orders, setOrders] = useState(true);
   // console.log(orders);
+
+  const [orders, setOrders] = useState([]);
+  console.log(orders, setOrders);
 
   // function handel(value) {
   //   setOrders(value);
