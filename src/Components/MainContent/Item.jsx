@@ -1,7 +1,10 @@
+import { useState } from "react";
 import Button from "../Common/Button";
-import Flas from "../ComponentSvg/Flas";
+import Minus from "../ComponentSvg/Minus";
+import Plus from "../ComponentSvg/Plus";
 
 export default function Item({ svg, name, price }) {
+  const [item, setItem] = useState(true);
   return (
     <div className="bg-gray-700 bg-opacity-30 rounded-md p-3 mb-3 flex justify-between items-center hover:bg-opacity-40 transition-all duration-300">
       <div className="flex items-center">
@@ -14,7 +17,7 @@ export default function Item({ svg, name, price }) {
         </div>
       </div>
       <Button buttonStyle="w-8 h-8 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition-colors duration-300 cursor-pointer">
-        <Flas />
+        {item ? <Plus /> : <Minus />}
       </Button>
     </div>
   );

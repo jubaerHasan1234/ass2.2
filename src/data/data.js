@@ -7,8 +7,8 @@ import hamburger from "../assets/hamburger.svg";
 import pizza from "../assets/pizza.svg";
 import sandwich from "../assets/sandwich-svgrepo-com (1).svg";
 import submarineSandwich from "../assets/submarine.svg";
-import Flas from "../Components/ComponentSvg/Flas";
 import Minus from "../Components/ComponentSvg/Minus";
+import Flas from "../Components/ComponentSvg/Plus";
 /* items data start */
 const itemsData = [
   { svg: hamburger, name: "Hamburger", price: 300, Flas, Minus },
